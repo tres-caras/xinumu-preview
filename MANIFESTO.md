@@ -4,7 +4,7 @@
 
 This manifesto expresses an aspiration. The initiator approved the mission, the vision and the eight principles; the community has not yet ratified them. To see what can be done today, read the note on the current stage in [Mission and vision](MISSION_AND_VISION.md).
 
-We imagine a world where people have real power over the decisions that change their lives. Where they can investigate together, propose different futures, choose priorities and demand a response from those responsible for acting. From a street in Buenos Aires, New York or Tokyo to a decision that affects all of humanity, the question is the same: how can we ensure that those who live with the consequences can also make decisions?
+We imagine a world where people have real power over the decisions that change their lives. Where they can investigate together, propose different futures, choose priorities and demand a response from those responsible for acting. From a street in Buenos Aires, New York or Tokyo to a decision that affects all of humanity, the question is the same: how can we ensure that those who live with the consequences can also decide?
 
 ## Investigating and proposing together
 
@@ -28,7 +28,7 @@ Before a vote, it must be clear who can take part, what effect the result will h
 
 Every collective decision must leave a public record of its reasoning, results and follow-up, while protecting individual identity and individual votes. If an authority departs from an agreed decision, it must be able to explain why, with public reasons and a path for review.
 
-## Bringing solutions within everyone's reach
+## Bringing solutions within each person's reach
 
 We imagine a use of artificial intelligence that goes beyond research, producing information or suggesting alternatives. It can also provide a direct, everyday way to access solutions that the community has already developed, agreed upon and implemented. A person could express a need in a conversation with their assistant, which could, where appropriate, activate existing mechanisms without requiring the person to explain their situation again to different intermediaries or have their case put to another vote.
 
@@ -36,7 +36,7 @@ For example, in a future society with accessible healthcare services and establi
 
 We want to use technology both to collaborate in building new solutions and to make existing solutions accessible to each person. The aim is for the capabilities accumulated by the community to translate into concrete responses to human needs.
 
-## Making participation accessible to everyone
+## Putting participation within everyone's reach
 
 We want contributions to matter: someone should be able to take what you have done, build on it and show you what happened. Time, caregiving and fieldwork also come at a cost. We aspire to a future in which people can devote part of their lives to creating collective value and receive fair economic compensation proportional to their verifiable contribution. Recognizing that value creates an incentive to participate and makes participation more accessible beyond those who can afford to work for free.
 
@@ -56,6 +56,6 @@ At a global scale, people could participate in choosing humanity's shared priori
 
 The project may begin in a local community, but its horizon is universal. Xinumu aspires to be an open, non-profit and non-partisan initiative. It does not depend on an interface, a platform, an AI provider or a repository. Nor does it belong forever to the person who initiates it.
 
-This manifesto is a living draft to be discussed and rewritten by those who choose to build it. Its principles can evolve through an explicit collective process, in which neither the initiator, a majority nor an administrator can override basic rights.
+This manifesto is a living draft to be discussed and rewritten by those who choose to build it. Its principles can evolve through an explicit collective process, in which neither the initiator, nor a majority, nor an administrator can override basic rights.
 
 See also [Founding principles](PRINCIPLES.md).
