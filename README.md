@@ -6,7 +6,9 @@ Xinumu is an open civic project. We're building ways for people to investigate s
 
 You can help by challenging an assumption, sharing experience from another project or making a document easier to understand. You don't need to write code or use AI.
 
-[How to contribute](CONTRIBUTING.md) offers examples and a guide to your first contribution. We use real situations to test the method. Xinumu has no service for handling local requests at this stage.
+[How to contribute](CONTRIBUTING.md) offers examples and a guide to your first contribution. We use real situations to test the method.
+
+Xinumu is at a very early stage. There are founding texts and eight principles, and no software yet. It has no service for handling local requests.
 
 ## Start here
 
