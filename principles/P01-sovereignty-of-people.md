@@ -12,6 +12,7 @@ Technology can help us understand problems better and find alternatives, but peo
 
 - An AI analyzes reports on a city's traffic and presents several solutions. Residents can discuss them, ask for more information and decide which one they prefer.
 - A woman who knows a problem in her neighborhood can contribute her experience even if she has no computer and does not use AI.
+- An AI recommends closing a street to traffic because the data shows fewer accidents. The residents know the ambulance takes that street to the hospital, and they choose another alternative. The recommendation stays on record with its reasoning; the decision belongs to people.
 
 ## What doesn't it mean? What remains open?
 

@@ -16,13 +16,13 @@ The project must not belong indefinitely to a single person or become a partisan
 
 ## How the principles can evolve
 
-In the founding review of December 14, 2026, the initiator noted that what we know today does not let us anticipate how humanity and artificial intelligence will evolve over the coming decades. For that reason, the principles were not declared eternally unalterable. Their current wording and their guarantees of rights stand; any future change requires an explicit collective process.
+Today we cannot anticipate how humanity and artificial intelligence will evolve over the coming decades. For that reason, the principles are not declared eternally unalterable. Their current wording and their guarantees of rights stand; any future change requires an explicit collective process.
 
 One question is left open: which changes to the principles can we accept and still be Xinumu? Any change to its foundations calls for deep reflection on its consequences and on the project's identity. No reform procedure is established now, and delegating political authority to an AI is not authorized.
 
 ## The floor of rights and the direction of change
 
-On the same day, the initiator agreed on two criteria that give a first answer to that question, and later refined them after a review. They do not change the wording of the principle.
+Two criteria give a first answer to that question. They do not change the wording of the principle.
 
 **Which are the basic rights?** Xinumu does not draft its own list. It takes as a minimum the [Universal Declaration of Human Rights](https://www.un.org/en/about-us/universal-declaration-of-human-rights) (United Nations, 1948): the project never protects less than that. It is a floor, not a ceiling.
 
