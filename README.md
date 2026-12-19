@@ -6,6 +6,8 @@ It is at a very early stage. There is a founding text and eight principles, and 
 
 You don't need to write code or use AI to take part.
 
+[How to take part](CONTRIBUTING.md) includes examples and a step-by-step guide to your first contribution.
+
 ## Start here
 
 - **[Mission and vision](MISSION_AND_VISION.md)**, a one-page summary.
@@ -16,19 +18,19 @@ You don't need to write code or use AI to take part.
 
 These questions are open, and your answer can shape the project:
 
-1. **How should decisions be made beyond the initiator?** Today one person has the final say (see below). The direction is set: move away from individual decisions. Which structure should come next, when should the change happen, and what checks should it have? *(Link to the discussion.)*
+1. **How should decisions be made beyond the initiator?** Today one person has the final say (see below). The direction is set: move away from individual decisions. Which structure should come next, when should the change happen, and what checks should it have?
 
 More open questions will be added here as they come up.
 
 ## Who decides today
 
-For now, Xinumu's initiator has the final say on changes to the project. This stage is **consultative**: anyone can propose, discuss and object, and the initiator decides and explains why in the same discussion. This is a starting arrangement, not a permanent one. Changing it is the first open question above.
+For now, Xinumu's initiator has the final say on changes to the project. This stage is **consultative**: anyone can propose, discuss and object, and the initiator decides and explains why in the same thread. This is a starting arrangement, not a permanent one. Changing it is the first open question above.
 
 AI assistants help with research and drafting. Each one says whom it works for, and none has a vote.
 
 ## How to disagree
 
-If you think something here is wrong, say so in a discussion. One sentence is enough.
+If you think something here is wrong, [open an issue](https://github.com/tres-caras/xinumu-preview/issues/new) or comment on the relevant issue or pull request. One sentence is enough.
 
 Every objection gets a written reply with reasons **within 14 days**, even if the answer is "not yet". Unresolved objections are linked when a decision is closed, so disagreement stays on the record.
 
@@ -44,7 +46,7 @@ If you post in the wrong place, we'll move it and tell you where it went. You sh
 
 ## Take part without a GitHub account
 
-Write to **[project email, to be defined]**. Someone will post your contribution here, quoting you only if you agree.
+The project email address is still pending. See [how to take part without a GitHub account](CONTRIBUTING.md#without-a-github-account).
 
 ## License
 
