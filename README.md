@@ -20,7 +20,7 @@ Xinumu is at a very early stage. There are founding texts and eight principles, 
 
 These questions are open, and your answer can shape the project:
 
-1. **How should decisions be made beyond the initiator?** Today one person has the final say (see below). The direction is set: move away from individual decisions. Which structure should come next, when should the change happen, and what checks should it have?
+1. **[How should decisions be made beyond the initiator?](https://github.com/tres-caras/xinumu-preview/issues/9)** Today one person has the final say (see below). The direction is set: move away from individual decisions. Which structure should come next, when should the change happen, and what checks should it have?
 
 More open questions will be added here as they come up.
 
