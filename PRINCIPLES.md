@@ -20,7 +20,7 @@ Any agenda, question, alternative or prioritization criterion must be open to be
 
 [Plain-language explanation and examples](principles/P03-scale-of-consequences.md)
 
-A decision belongs at the closest scale that can take responsibility for the problem and include those who live with its consequences. If its effects or resources go beyond that scale, the shared dimension is decided together with the affected communities. The same principle holds from a single street to the whole world.
+A decision belongs at the closest scale that can take responsibility for the problem and include those who live with its consequences. If its effects or resources go beyond that scale, the shared dimension is decided together with the affected communities. The same principle holds from a single city block to the whole world.
 
 ## P04 — Traceability and accountability
 
@@ -38,7 +38,7 @@ Contributions must be open to being documented, verified, questioned and continu
 
 [Plain-language explanation and examples](principles/P06-contribution-economy.md)
 
-Participation must be within everyone's reach. Work that creates collective value should be able to receive fair economic compensation, proportional to the contribution made. The mechanisms for funding, verification and distribution will have to be built collectively, without a person's economic means giving them greater decision-making power.
+Participation must be within everyone's reach. Work that creates collective value must be able to receive fair economic compensation, proportional to the contribution made. The mechanisms for funding, verification and distribution will have to be built collectively, without a person's economic means giving them greater decision-making power.
 
 Compensation is an incentive to contribute; it does not turn the initiative into a business meant to profit those who started it or administer it. Money does not buy votes or authority. The specific mechanisms remain open.
 
@@ -52,7 +52,7 @@ The initiative aspires to be open, non-profit and non-partisan. Neither the init
 
 [Plain-language explanation and examples](principles/P08-consolidating-and-carrying-out-collective-solutions.md)
 
-Solutions that have been collectively agreed and validated should be able to become permanent, accessible and efficient mechanisms that meet people's needs without requiring a new deliberation for each case. Carrying them out may be automated when there are sufficient guarantees of safety, oversight, accountability and review.
+Solutions that have been collectively agreed and validated must be able to become permanent, accessible and efficient mechanisms that meet people's needs without requiring a new deliberation for each case. Carrying them out may be automated when there are sufficient guarantees of safety, oversight, accountability and review.
 
 ## An example of how they apply (illustrative, not a technical specification)
 
