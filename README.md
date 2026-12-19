@@ -2,11 +2,11 @@
 
 Xinumu is an open civic project. We're building ways for people to investigate shared problems, make decisions together and check what happens next, from a single street to the whole world.
 
-It is at a very early stage. There is a founding text and eight principles, and no software yet. That's why this is a good moment to join: the rules are still being written.
+**Right now, we're inviting you to help build Xinumu.** What have we overlooked in our vision? Where might our principles fail in practice? How should people share decision-making power as the project grows?
 
-You don't need to write code or use AI to take part.
+You can help by challenging an assumption, sharing experience from another project or making a document easier to understand. You don't need to write code or use AI.
 
-[How to take part](CONTRIBUTING.md) includes examples and a step-by-step guide to your first contribution.
+[How to contribute](CONTRIBUTING.md) offers examples and a guide to your first contribution. We use real situations to test the method. Xinumu has no service for handling local requests at this stage.
 
 ## Start here
 
