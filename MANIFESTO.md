@@ -4,7 +4,7 @@
 
 This manifesto expresses an aspiration. The initiator approved the mission, the vision and the eight principles; the community has not yet ratified them. To see what can be done today, read the note on the current stage in [Mission and vision](MISSION_AND_VISION.md).
 
-We imagine a world where people have real power over the decisions that change their lives. Where they can investigate together, propose different futures, choose priorities and demand a response from those responsible for acting. From a street in Buenos Aires, New York or Tokyo to a decision that affects all of humanity, the question is the same: how can we ensure that those who live with the consequences can also take part in making the decisions?
+We imagine a world where people have real power over the decisions that change their lives. Where they can investigate together, propose different futures, choose priorities and demand a response from those responsible for acting. From a street in Buenos Aires, New York or Tokyo to a decision that affects all of humanity, the question is the same: how can we ensure that those who live with the consequences can also make decisions?
 
 ## Investigating and proposing together
 
@@ -26,7 +26,7 @@ A distant majority must not override the rights of those who live with the direc
 
 Before a vote, it must be clear who can take part, what effect the result will have, what resources are at stake and who must answer for it. If there is not yet a commitment to carry it out, the proposal must be presented as a consultation rather than a binding decision.
 
-Every collective decision must leave a public record of its reasoning, results and follow-up, while protecting individual identity and individual votes. If an authority departs from an agreed decision, there must be a way for that authority to explain why, giving public reasons, and a path for review.
+Every collective decision must leave a public record of its reasoning, results and follow-up, while protecting individual identity and individual votes. If an authority departs from an agreed decision, it must be able to explain why, with public reasons and a path for review.
 
 ## Bringing solutions within everyone's reach
 
