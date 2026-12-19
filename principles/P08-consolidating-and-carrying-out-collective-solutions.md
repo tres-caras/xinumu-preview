@@ -6,7 +6,7 @@ The examples illustrate the principle: they show how Xinumu should work, not som
 
 ## What does it mean in plain words?
 
-When a need has already been researched and there is a solution that has been validated, agreed and implemented by the competent bodies, people must be able to access it without having to start the collective debate again. Society should accumulate not only knowledge, but also solutions that work in practice and can be activated when they are needed.
+When a need has already been researched and there is a solution that has been validated, agreed and implemented by the competent bodies, people must be able to access it without having to start the collective debate again. Society must accumulate not only knowledge, but also solutions that work in practice and can be activated when they are needed.
 
 ## Carrying out is not choosing
 

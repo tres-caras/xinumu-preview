@@ -6,7 +6,7 @@ The examples illustrate the principle: they show how Xinumu should work, not som
 
 ## What does it mean in plain words?
 
-Each problem should be dealt with at the closest level that can solve it, including the people who will live with its consequences. If it affects other communities, they must have a voice too.
+Each problem must be addressed at the closest level that can solve it, including the people who will live with its consequences. If it affects other communities, they must have a voice too.
 
 ## Examples
 
